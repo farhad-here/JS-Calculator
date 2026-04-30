@@ -1,0 +1,79 @@
+/* phone */
+@media (min-width:320px) and (max-width:480px) {
+
+       /* style for calculator template*/
+       .calculator{
+              gap: 1rem;
+              width: fit-content;
+              height: fit-content;
+       }
+       /* style for display */
+       input{
+              margin-top: 5px;
+              font-size: 20px;
+       }
+       /* style for buttons */
+       .buttons-cal button{
+              padding: 20px;
+              width: 65px;
+              height: 55px;
+              font-size: 15px;
+     
+
+       }
+
+       
+}
+/* Ipad , Tablets */
+@media (min-width:481px) and (max-width:768px) {
+
+       /* style for calculator template*/
+       .calculator{
+              gap: 1rem;
+              width: 397px;
+              height: 504px;
+       }
+       /* style for display */
+       input{
+              margin-top: 5px;
+              font-size: 25px;
+              width: 310px;
+       }
+       /* style for buttons */
+       .buttons-cal{
+              gap:10px;
+       }
+       .buttons-cal button{
+              font-size: 20px;
+     
+       }
+
+       
+}
+
+/* small screen and laptops and Desktop */
+@media (min-width:769px){
+       /* style for calculator template*/
+       .calculator{
+              gap: 1rem;
+              width: 500px;
+              height: 500px;       
+       }
+       /* style for display */
+       input{
+              width: 80%;
+              margin-top: 5px;
+              font-size: 20px;
+       }
+       /* style for buttons */
+       .buttons-cal{
+              width: 80%;
+              gap:10px;
+       }
+       .buttons-cal button{
+              font-size: 20px;
+              width: 100%;
+       }
+
+       
+}

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+       <meta charset="UTF-8">
+       <meta name="viewport" content="width=device-width, initial-scale=1.0">
+       <title>calculator</title>
+       <link rel="stylesheet" href="./css/style.css">
+       <link rel="stylesheet" href="./css/responsive.css">
+
+</head>
+<body>
+       <!-- calculator -->
+        <div class="calculator">
+              <!-- exhibition -->
+              <input type="text" id="display" readonly>
+              <!-- buttons -->
+              <div class="buttons-cal">
+                     <!-- number seven eight nine -->
+                     <button onclick="appendVal('7')">7</button>
+                     <button onclick="appendVal('8')">8</button>
+                     <button onclick="appendVal('9')">9</button>
+                     <!-- divide -->
+                     <button onclick="appendVal('/')" id="sign">/</button>
+                     <!-- number four five six -->
+                     <button onclick="appendVal('4')">4</button>
+                     <button onclick="appendVal('5')">5</button>
+                     <button onclick="appendVal('6')">6</button>
+                     <!-- multiply -->
+                     <button onclick="appendVal('*')" id="sign">*</button>
+                     <!-- number one two three -->
+                     <button onclick="appendVal('1')">1</button>
+                     <button onclick="appendVal('2')">2</button>
+                     <button onclick="appendVal('3')">3</button>
+                     <!-- sub -->
+                     <button onclick="appendVal('-')" id="sign">-</button>
+                     <!-- number zero -->
+                     <button onclick="appendVal('0')">0</button>
+                     <!-- for float number -->
+                     <button onclick="appendVal('.')">.</button>
+                     <!-- equal -->
+                     <button onclick="calculate()" id="sign">=</button>
+                     <!-- plus -->
+                     <button onclick="appendVal('+')" id="sign">+</button>
+                     <!-- clear the display -->
+                     <button onclick="clearDisplay()" class="clear">clear</button>
+
+              </div>
+        </div>
+       <!-- script -->
+       <script src="./JS/script.js"></script>
+</body>
+</html>
